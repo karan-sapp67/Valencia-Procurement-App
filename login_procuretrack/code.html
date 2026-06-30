@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ProcureTrack - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-variant": "#e0e3e5",
+                "on-tertiary": "#ffffff",
+                "tertiary-container": "#007d55",
+                "on-tertiary-fixed-variant": "#005236",
+                "secondary": "#515f74",
+                "surface-tint": "#0053db",
+                "on-error": "#ffffff",
+                "on-secondary-container": "#57657a",
+                "on-primary-fixed-variant": "#003ea8",
+                "outline-variant": "#c3c6d7",
+                "inverse-on-surface": "#eff1f3",
+                "error": "#ba1a1a",
+                "surface-bright": "#f7f9fb",
+                "primary": "#004ac6",
+                "on-surface": "#191c1e",
+                "surface": "#f7f9fb",
+                "background": "#f7f9fb",
+                "primary-fixed-dim": "#b4c5ff",
+                "primary-container": "#2563eb",
+                "outline": "#737686",
+                "on-secondary-fixed-variant": "#3a485b",
+                "tertiary-fixed": "#6ffbbe",
+                "surface-container": "#eceef0",
+                "secondary-fixed": "#d5e3fc",
+                "on-surface-variant": "#434655",
+                "on-tertiary-container": "#bdffdb",
+                "surface-container-lowest": "#ffffff",
+                "surface-container-high": "#e6e8ea",
+                "primary-fixed": "#dbe1ff",
+                "on-secondary-fixed": "#0d1c2e",
+                "on-primary-container": "#eeefff",
+                "inverse-surface": "#2d3133",
+                "tertiary-fixed-dim": "#4edea3",
+                "secondary-container": "#d5e3fc",
+                "on-tertiary-fixed": "#002113",
+                "on-secondary": "#ffffff",
+                "on-primary-fixed": "#00174b",
+                "on-background": "#191c1e",
+                "inverse-primary": "#b4c5ff",
+                "surface-container-highest": "#e0e3e5",
+                "error-container": "#ffdad6",
+                "surface-container-low": "#f2f4f6",
+                "on-error-container": "#93000a",
+                "secondary-fixed-dim": "#b9c7df",
+                "on-primary": "#ffffff",
+                "surface-dim": "#d8dadc",
+                "tertiary": "#006242"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "xs": "4px",
+                "xl": "32px",
+                "sm": "8px",
+                "lg": "24px",
+                "margin": "24px",
+                "md": "16px",
+                "base": "4px",
+                "gutter": "16px"
+        },
+        "fontFamily": {
+                "label-md": [
+                        "Geist"
+                ],
+                "headline-sm": [
+                        "Geist"
+                ],
+                "display-lg": [
+                        "Geist"
+                ],
+                "label-sm": [
+                        "Geist"
+                ],
+                "body-sm": [
+                        "Geist"
+                ],
+                "body-md": [
+                        "Geist"
+                ],
+                "headline-md": [
+                        "Geist"
+                ],
+                "body-lg": [
+                        "Geist"
+                ]
+        },
+        "fontSize": {
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-sm": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg": [
+                        "36px",
+                        {
+                                "lineHeight": "44px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "11px",
+                        {
+                                "lineHeight": "14px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-sm": [
+                        "13px",
+                        {
+                                "lineHeight": "18px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center p-md md:p-margin">
+<div class="w-full max-w-md">
+<!-- Main Content Canvas -->
+<main class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg shadow-sm">
+<!-- Header Section -->
+<div class="text-center mb-xl">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary-container/10 mb-sm text-primary">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-xs">ProcureTrack</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Sign in to manage your procurement operations.</p>
+</div>
+<!-- Login Form -->
+<form class="space-y-lg">
+<!-- Role Selection -->
+<fieldset class="space-y-sm">
+<legend class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Select Role</legend>
+<div class="grid grid-cols-2 gap-sm">
+<label class="relative flex cursor-pointer items-center justify-center rounded border border-outline-variant p-md hover:bg-surface-container-low transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary-container/5 has-[:checked]:text-primary">
+<input checked="" class="sr-only" name="role" type="radio" value="employee"/>
+<span class="font-body-md text-body-md font-medium">Employee</span>
+</label>
+<label class="relative flex cursor-pointer items-center justify-center rounded border border-outline-variant p-md hover:bg-surface-container-low transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary-container/5 has-[:checked]:text-primary">
+<input class="sr-only" name="role" type="radio" value="admin"/>
+<span class="font-body-md text-body-md font-medium">Admin</span>
+</label>
+</div>
+</fieldset>
+<!-- Input Fields -->
+<div class="space-y-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-xs" for="email">Email Address</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-sm flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<input class="block w-full pl-xl pr-sm py-sm font-body-md text-body-md bg-surface-container-lowest border border-outline-variant rounded focus:ring-2 focus:ring-primary focus:border-primary placeholder:text-on-surface-variant/50" id="email" name="email" placeholder="name@company.com" required="" type="email"/>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="password">Password</label>
+<a class="font-label-md text-label-md text-primary hover:underline" href="#">Forgot password?</a>
+</div>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-sm flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<input class="block w-full pl-xl pr-sm py-sm font-body-md text-body-md bg-surface-container-lowest border border-outline-variant rounded focus:ring-2 focus:ring-primary focus:border-primary placeholder:text-on-surface-variant/50" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="pt-sm">
+<button class="w-full flex items-center justify-center bg-primary-container text-on-primary-container font-label-md text-label-md py-md rounded hover:opacity-90 transition-opacity active:scale-[0.98]" type="submit">
+                    Sign In
+                    <span class="material-symbols-outlined ml-xs text-sm">arrow_forward</span>
+</button>
+</div>
+</form>
+<div class="mt-xl text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                By signing in, you agree to our <a class="text-primary hover:underline" href="#">Terms of Service</a> and <a class="text-primary hover:underline" href="#">Privacy Policy</a>.
+            </p>
+</div>
+</main>
+</div>
+</body></html>

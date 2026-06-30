@@ -1,0 +1,41 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isConfiguredAdminEmail() {
+      return signedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email in [
+          "admin@procuretrack.local",
+          "admin@valencianutrition.com"
+        ];
+    }
+
+    function isAdmin() {
+      return signedIn() && (request.auth.token.admin == true || isConfiguredAdminEmail());
+    }
+
+    function validUpload() {
+      return request.resource.size < 25 * 1024 * 1024
+        && request.resource.metadata.uploadedBy == request.auth.uid;
+    }
+
+    match /users/{userId}/documents/{allPaths=**} {
+      allow read: if signedIn() && (request.auth.uid == userId || isAdmin());
+      allow write: if signedIn() && request.auth.uid == userId && validUpload();
+    }
+
+    match /documents/{allPaths=**} {
+      allow read: if signedIn() && (isAdmin() || resource.metadata.uploadedBy == request.auth.uid);
+      allow write: if signedIn() && validUpload();
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ProcureTrack - All Comparisons</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#515f74",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "on-primary-fixed": "#00174b",
+                        "outline": "#737686",
+                        "primary": "#004ac6",
+                        "on-primary-container": "#eeefff",
+                        "secondary-fixed": "#d5e3fc",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eceef0",
+                        "surface-container-high": "#e6e8ea",
+                        "secondary-container": "#d5e3fc",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "surface-bright": "#f7f9fb",
+                        "surface-container-low": "#f2f4f6",
+                        "on-tertiary-container": "#bdffdb",
+                        "surface-tint": "#0053db",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary-fixed": "#dbe1ff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "surface-dim": "#d8dadc",
+                        "on-tertiary-fixed": "#002113",
+                        "inverse-surface": "#2d3133",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#b4c5ff",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "tertiary": "#006242",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f7f9fb",
+                        "tertiary-fixed": "#6ffbbe",
+                        "on-surface-variant": "#434655",
+                        "on-surface": "#191c1e",
+                        "on-background": "#191c1e",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#007d55",
+                        "outline-variant": "#c3c6d7",
+                        "on-secondary-container": "#57657a",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e0e3e5",
+                        "primary-container": "#2563eb",
+                        "surface": "#f7f9fb",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#b4c5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin": "24px",
+                        "gutter": "16px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "body-lg": ["Geist"],
+                        "label-sm": ["Geist"],
+                        "headline-sm": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "body-md": ["Geist"],
+                        "headline-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "headline-sm": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Geist', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col md:flex-row">
+<!-- TopAppBar (Mobile) -->
+<header class="md:hidden w-full top-0 sticky bg-surface border-b border-outline-variant flex justify-between items-center px-margin py-md z-40">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer active:opacity-70">menu</span>
+<span class="text-headline-md font-headline-md text-primary">ProcureTrack</span>
+</div>
+<div>
+<img alt="User profile" class="w-8 h-8 rounded-full border border-outline-variant cursor-pointer active:opacity-70" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLnOROlJxfTDsYhNanEO52CqBFTDH9u2bV6LToVIr3vYhPQw6FBMhYd4_bGjUnFa7V4fnzrr6wQRxCS6YmEeeG61BLCgAlGpdbKvUQTEignf3KxnjcWaQwz5cKgun9KNdoGfMLVcSmWP_c5_4Orkgk9oOBuDliqUifKVbr_R2q-7BUUAH_e7Hqwt6Q6BCEsjSmOUDB4ErEZ1Vx3a6Qh4qPjcqO-Ry223_VBDG8lgUZKqTI6ZmOoTxlb4BGIl_M_ZtBhxcZflprEIWl"/>
+</div>
+</header>
+<!-- SideNav (Desktop) -->
+<nav class="hidden md:flex flex-col w-64 bg-surface border-r border-outline-variant min-h-screen sticky top-0 z-40">
+<div class="p-lg flex items-center border-b border-outline-variant">
+<span class="text-headline-md font-headline-md text-primary">ProcureTrack</span>
+</div>
+<div class="flex-1 py-md flex flex-col gap-xs">
+<a class="flex items-center gap-md px-lg py-sm text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined">request_quote</span>
+<span class="font-label-md text-label-md">Requests</span>
+</a>
+<a class="flex items-center gap-md px-lg py-sm text-primary font-bold bg-surface-container-low border-r-2 border-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">compare_arrows</span>
+<span class="font-label-md text-label-md">Compare</span>
+</a>
+<a class="flex items-center gap-md px-lg py-sm text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-md text-label-md">Vendors</span>
+</a>
+</div>
+<div class="p-lg border-t border-outline-variant flex flex-col gap-xs">
+<a class="flex items-center gap-md py-sm text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+<div class="flex items-center gap-sm mt-md">
+<img alt="User profile" class="w-10 h-10 rounded-full border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb24zAu0-M7bKT6uLDubrvMjLzYBYKMY5v8u9V0W8wOWQ9ULSd-6a83lb2Z4bl4kaVAAVqPOGDXWdc_n2xGsZ4VOe3d7QDpU8vhNXhzitxHvkoIT9Qm2nW2zWNHstxN0hPIL2HQK6t5qKqqZgbHVWWUiWCxPmWlW-LsoWeJrrWWC5AVysot6CkOsrYIsUyyUzCZhZ7rfMJajj0qGdlMSXpXT7SMSNSP11wUVjz3-wChk6Z2Re_ndz9yatEBVS1vz5C5RpgfmSGN09H"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm font-semibold">Admin User</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Procurement Head</span>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 p-md md:p-lg lg:p-xl pb-24 md:pb-lg flex flex-col gap-lg overflow-x-hidden">
+<!-- Page Header & Breadcrumbs -->
+<div class="flex flex-col gap-sm">
+<nav class="flex items-center gap-xs text-on-surface-variant font-body-sm text-body-sm">
+<span>Home</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="font-semibold text-primary">All Comparisons</span>
+</nav>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-md">
+<h1 class="font-display-lg text-display-lg text-on-background">All Comparisons</h1>
+<div class="flex items-center gap-sm w-full md:w-auto">
+<button class="flex items-center justify-center gap-xs px-md py-sm bg-surface-container-lowest border border-outline-variant text-on-surface-variant rounded font-label-md text-label-md hover:bg-surface-container-low transition-colors w-full md:w-auto">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                        Export
+                    </button>
+<button class="flex items-center justify-center gap-xs px-md py-sm bg-primary text-on-primary rounded font-label-md text-label-md hover:bg-primary-container transition-colors w-full md:w-auto">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        New Comparison
+                    </button>
+</div>
+</div>
+</div>
+<!-- Controls: Search & Filters -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded p-md flex flex-col md:flex-row gap-md items-center shadow-sm">
+<div class="relative w-full md:w-96">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full pl-xl pr-sm py-sm bg-surface rounded border border-outline-variant focus:ring-2 focus:ring-primary focus:border-primary font-body-sm text-body-sm text-on-background placeholder-on-surface-variant outline-none" placeholder="Search by ID, Title, or Vendor..." type="text"/>
+</div>
+<div class="flex items-center gap-sm w-full md:w-auto overflow-x-auto pb-2 md:pb-0 hide-scrollbar">
+<select class="px-md py-sm bg-surface-container-lowest border border-outline-variant rounded font-body-sm text-body-sm text-on-surface-variant focus:ring-2 focus:ring-primary outline-none whitespace-nowrap">
+<option>All Departments</option>
+<option>IT Infrastructure</option>
+<option>Marketing</option>
+<option>Facilities</option>
+<option>HR</option>
+</select>
+<select class="px-md py-sm bg-surface-container-lowest border border-outline-variant rounded font-body-sm text-body-sm text-on-surface-variant focus:ring-2 focus:ring-primary outline-none whitespace-nowrap">
+<option>All Statuses</option>
+<option>In Review</option>
+<option>Approved</option>
+<option>Pending Vendor</option>
+<option>Closed</option>
+</select>
+<div class="flex items-center gap-xs px-md py-sm bg-surface-container-lowest border border-outline-variant rounded cursor-pointer hover:bg-surface-container-low transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">calendar_today</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Date Range</span>
+</div>
+</div>
+<div class="md:ml-auto flex items-center gap-sm w-full md:w-auto justify-end">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sort by:</span>
+<select class="px-sm py-xs bg-transparent border-none font-body-sm text-body-sm text-on-background focus:ring-0 cursor-pointer font-semibold">
+<option>Newest First</option>
+<option>Oldest First</option>
+<option>Highest Value</option>
+</select>
+</div>
+</div>
+<!-- Data Presentation (Responsive Grid/Table Hybrid) -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded overflow-hidden shadow-sm flex flex-col">
+<!-- Desktop Header -->
+<div class="hidden lg:grid grid-cols-12 gap-sm px-md py-sm bg-surface-container-low border-b border-outline-variant font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+<div class="col-span-1">ID</div>
+<div class="col-span-3">Purchase Title</div>
+<div class="col-span-2">Department</div>
+<div class="col-span-2">Created By</div>
+<div class="col-span-1 text-center">Vendors</div>
+<div class="col-span-1">Status</div>
+<div class="col-span-2 text-right">Actions</div>
+</div>
+<!-- List Items -->
+<div class="flex flex-col divide-y divide-outline-variant">
+<!-- Item 1 -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-y-sm lg:gap-x-sm p-md lg:py-xs lg:px-md items-start lg:items-center hover:bg-surface-bright transition-colors group">
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">ID:</span>
+<span class="font-body-sm text-body-sm font-semibold">CMP-2024-089</span>
+</div>
+<div class="lg:col-span-3 flex flex-col">
+<span class="font-body-sm text-body-sm font-semibold text-on-background line-clamp-1">Enterprise Cloud Storage Migration (Q3)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant lg:hidden">Created: Oct 12, 2024</span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Dept:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">dns</span>
+                            IT Infrastructure
+                        </span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Owner:</span>
+<div class="flex items-center gap-xs">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-sm text-label-sm">JS</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Jane Smith</span>
+</div>
+</div>
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-center w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Vendors:</span>
+<div class="flex items-center gap-1">
+<span class="font-body-sm text-body-sm font-semibold">4</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">store</span>
+</div>
+</div>
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Status:</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-tint/10 text-surface-tint font-label-sm text-label-sm border border-surface-tint/20">
+                            In Review
+                        </span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-end gap-sm w-full pt-sm lg:pt-0 border-t border-outline-variant lg:border-none mt-sm lg:mt-0">
+<button class="p-xs text-on-surface-variant hover:text-primary hover:bg-surface-container rounded transition-colors" title="Open Documents">
+<span class="material-symbols-outlined text-[20px]">folder_open</span>
+</button>
+<button class="px-sm py-xs bg-surface border border-outline-variant text-on-surface-variant rounded font-label-sm text-label-sm hover:bg-surface-container-low transition-colors">
+                            View Comparison
+                        </button>
+<button class="p-xs text-on-surface-variant hover:text-on-background lg:opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-y-sm lg:gap-x-sm p-md lg:py-xs lg:px-md items-start lg:items-center hover:bg-surface-bright transition-colors group">
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">ID:</span>
+<span class="font-body-sm text-body-sm font-semibold">CMP-2024-088</span>
+</div>
+<div class="lg:col-span-3 flex flex-col">
+<span class="font-body-sm text-body-sm font-semibold text-on-background line-clamp-1">Creative Agency Retainer 2025</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant lg:hidden">Created: Oct 10, 2024</span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Dept:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">campaign</span>
+                            Marketing
+                        </span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Owner:</span>
+<div class="flex items-center gap-xs">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-sm text-label-sm">MR</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Mark Rogers</span>
+</div>
+</div>
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-center w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Vendors:</span>
+<div class="flex items-center gap-1">
+<span class="font-body-sm text-body-sm font-semibold">3</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">store</span>
+</div>
+</div>
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Status:</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-label-sm text-label-sm border border-tertiary/20">
+                            Approved
+                        </span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-end gap-sm w-full pt-sm lg:pt-0 border-t border-outline-variant lg:border-none mt-sm lg:mt-0">
+<button class="p-xs text-on-surface-variant hover:text-primary hover:bg-surface-container rounded transition-colors" title="Open Documents">
+<span class="material-symbols-outlined text-[20px]">folder_open</span>
+</button>
+<button class="px-sm py-xs bg-surface border border-outline-variant text-on-surface-variant rounded font-label-sm text-label-sm hover:bg-surface-container-low transition-colors">
+                            View Comparison
+                        </button>
+<button class="p-xs text-on-surface-variant hover:text-on-background lg:opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-y-sm lg:gap-x-sm p-md lg:py-xs lg:px-md items-start lg:items-center hover:bg-surface-bright transition-colors group">
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">ID:</span>
+<span class="font-body-sm text-body-sm font-semibold">CMP-2024-085</span>
+</div>
+<div class="lg:col-span-3 flex flex-col">
+<span class="font-body-sm text-body-sm font-semibold text-on-background line-clamp-1">Office Furniture Refit - Floor 4</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant lg:hidden">Created: Oct 05, 2024</span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Dept:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">chair</span>
+                            Facilities
+                        </span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Owner:</span>
+<div class="flex items-center gap-xs">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-sm text-label-sm">AL</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Amanda Lee</span>
+</div>
+</div>
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-center w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Vendors:</span>
+<div class="flex items-center gap-1">
+<span class="font-body-sm text-body-sm font-semibold">5</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">store</span>
+</div>
+</div>
+<div class="lg:col-span-1 flex items-center justify-between lg:justify-start w-full">
+<span class="font-label-md text-label-md text-on-surface-variant lg:hidden">Status:</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm border border-secondary/20">
+                            Pending Vendor
+                        </span>
+</div>
+<div class="lg:col-span-2 flex items-center justify-end gap-sm w-full pt-sm lg:pt-0 border-t border-outline-variant lg:border-none mt-sm lg:mt-0">
+<button class="p-xs text-on-surface-variant hover:text-primary hover:bg-surface-container rounded transition-colors" title="Open Documents">
+<span class="material-symbols-outlined text-[20px]">folder_open</span>
+</button>
+<button class="px-sm py-xs bg-surface border border-outline-variant text-on-surface-variant rounded font-label-sm text-label-sm hover:bg-surface-container-low transition-colors">
+                            View Comparison
+                        </button>
+<button class="p-xs text-on-surface-variant hover:text-on-background lg:opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Pagination Footer -->
+<div class="p-md border-t border-outline-variant bg-surface-container-lowest flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Showing 1-10 of 45 comparisons</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs border border-outline-variant rounded text-on-surface-variant hover:bg-surface-container-low disabled:opacity-50">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded bg-primary text-on-primary font-label-sm text-label-sm">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container-low font-label-sm text-label-sm">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container-low font-label-sm text-label-sm">3</button>
+<span class="text-on-surface-variant">...</span>
+<button class="p-xs border border-outline-variant rounded text-on-surface-variant hover:bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden bg-surface-container border-t border-outline-variant shadow-sm fixed bottom-0 w-full z-50 flex justify-around items-center h-16 px-sm">
+<a class="flex flex-col items-center justify-center hover:bg-surface-container-high active:scale-95 transition-transform duration-150 h-full bg-secondary-container text-on-secondary-container rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">request_quote</span>
+<span class="font-label-md text-label-md mt-1">Requests</span>
+</a>
+<a class="flex flex-col items-center justify-center active:scale-95 transition-transform duration-150 text-on-secondary-fixed-variant w-full" href="#"><span class="material-symbols-outlined">compare_arrows</span><span class="font-label-md text-label-md mt-1">Compare</span></a>
+<a class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high active:scale-95 transition-transform duration-150 w-full h-full" href="#"><span class="material-symbols-outlined">task_alt</span><span class="font-label-md text-label-md mt-1">Approved</span></a>
+<a class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high active:scale-95 transition-transform duration-150 w-full h-full" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

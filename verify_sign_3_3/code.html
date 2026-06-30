@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ProcureTrack - Verification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#007d55",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "secondary": "#515f74",
+                        "surface-tint": "#0053db",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#57657a",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "outline-variant": "#c3c6d7",
+                        "inverse-on-surface": "#eff1f3",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#004ac6",
+                        "on-surface": "#191c1e",
+                        "surface": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "primary-container": "#2563eb",
+                        "outline": "#737686",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "tertiary-fixed": "#6ffbbe",
+                        "surface-container": "#eceef0",
+                        "secondary-fixed": "#d5e3fc",
+                        "on-surface-variant": "#434655",
+                        "on-tertiary-container": "#bdffdb",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e6e8ea",
+                        "primary-fixed": "#dbe1ff",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-primary-container": "#eeefff",
+                        "inverse-surface": "#2d3133",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "secondary-container": "#d5e3fc",
+                        "on-tertiary-fixed": "#002113",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#00174b",
+                        "on-background": "#191c1e",
+                        "inverse-primary": "#b4c5ff",
+                        "surface-container-highest": "#e0e3e5",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f2f4f6",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d8dadc",
+                        "tertiary": "#006242"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "margin": "24px",
+                        "md": "16px",
+                        "base": "4px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Geist"],
+                        "headline-sm": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "label-sm": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "body-md": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "body-lg": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-sm": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Geist', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline w-full top-0 sticky z-50">
+<div class="flex justify-between items-center px-margin py-md">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim cursor-pointer active:opacity-70">menu</span>
+<h1 class="text-headline-md font-headline-md text-primary dark:text-primary-fixed-dim font-extrabold tracking-tight">ProcureTrack</h1>
+</div>
+<div class="flex items-center gap-md hidden md:flex">
+<nav class="flex gap-lg">
+<a class="text-primary font-bold font-label-md text-label-md flex items-center gap-xs hover:bg-surface-container-low transition-colors px-sm py-xs rounded" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">request_quote</span>
+                        Requests
+                    </a>
+<a class="text-on-surface-variant font-label-md text-label-md flex items-center gap-xs hover:bg-surface-container-low transition-colors px-sm py-xs rounded" href="#">
+<span class="material-symbols-outlined">compare_arrows</span>
+                        Compare
+                    </a>
+<a class="text-on-surface-variant font-label-md text-label-md flex items-center gap-xs hover:bg-surface-container-low transition-colors px-sm py-xs rounded" href="#">
+<span class="material-symbols-outlined">storefront</span>
+                        Vendors
+                    </a>
+<a class="text-on-surface-variant font-label-md text-label-md flex items-center gap-xs hover:bg-surface-container-low transition-colors px-sm py-xs rounded" href="#">
+<span class="material-symbols-outlined">settings</span>
+                        Settings
+                    </a>
+</nav>
+</div>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container cursor-pointer">
+<span class="material-symbols-outlined text-sm">person</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow p-margin md:p-xl max-w-5xl mx-auto w-full pb-32 md:pb-xl">
+<!-- Breadcrumbs & Header -->
+<div class="mb-lg">
+<div class="flex items-center text-secondary font-body-sm text-body-sm mb-sm gap-xs">
+<span>Requests</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>REQ-2024-089</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface font-semibold">Verification</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface">Step 3: Verification &amp; Sign-off</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Review the finalized comparison matrix and provide your digital signature to submit for managerial review.</p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Summary Column (Spans 8 columns on desktop) -->
+<div class="md:col-span-8 flex flex-col gap-gutter">
+<!-- Request Details Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg hover:shadow-sm transition-shadow duration-200">
+<div class="flex justify-between items-start mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Request Summary</h3>
+<span class="bg-tertiary-container/10 text-tertiary px-sm py-xs rounded-full font-label-sm text-label-sm flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                            Comparison Complete
+                        </span>
+</div>
+<div class="grid grid-cols-2 gap-md font-body-sm text-body-sm">
+<div>
+<span class="text-on-surface-variant block mb-xs">Request ID</span>
+<span class="text-on-surface font-semibold">REQ-2024-089</span>
+</div>
+<div>
+<span class="text-on-surface-variant block mb-xs">Department</span>
+<span class="text-on-surface font-semibold">IT Infrastructure</span>
+</div>
+<div>
+<span class="text-on-surface-variant block mb-xs">Procurement Category</span>
+<span class="text-on-surface font-semibold">Hardware - Laptops</span>
+</div>
+<div>
+<span class="text-on-surface-variant block mb-xs">Target Date</span>
+<span class="text-on-surface font-semibold">Oct 15, 2024</span>
+</div>
+</div>
+</div>
+<!-- Selected Vendor Card -->
+<div class="bg-primary-container/5 border border-primary-fixed-dim rounded-xl p-lg relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary-container"></div>
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Recommended Vendor</h3>
+<button class="text-primary font-label-sm text-label-sm flex items-center gap-xs hover:underline">
+                            View Matrix
+                            <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</button>
+</div>
+<div class="flex items-center gap-md mb-md">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-secondary">computer</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">TechSolutions Inc.</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tier 1 Preferred Supplier</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded border border-outline-variant overflow-hidden">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container-low border-b border-outline-variant text-on-surface-variant">
+<tr>
+<th class="px-sm py-xs font-semibold">Item</th>
+<th class="px-sm py-xs font-semibold">Qty</th>
+<th class="px-sm py-xs font-semibold text-right">Unit Price</th>
+<th class="px-sm py-xs font-semibold text-right">Total</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="px-sm py-xs">DevPro Workstation Laptops</td>
+<td class="px-sm py-xs">25</td>
+<td class="px-sm py-xs text-right">$1,450.00</td>
+<td class="px-sm py-xs text-right font-medium">$36,250.00</td>
+</tr>
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="px-sm py-xs">Standard Docking Stations</td>
+<td class="px-sm py-xs">25</td>
+<td class="px-sm py-xs text-right">$120.00</td>
+<td class="px-sm py-xs text-right font-medium">$3,000.00</td>
+</tr>
+</tbody>
+<tfoot class="bg-surface-container-low border-t border-outline-variant font-semibold text-on-surface">
+<tr>
+<td class="px-sm py-xs text-right" colspan="3">Total Recommended Award:</td>
+<td class="px-sm py-xs text-right text-primary-container">$39,250.00</td>
+</tr>
+</tfoot>
+</table>
+</div>
+</div>
+</div>
+<!-- Signature Column (Spans 4 columns on desktop) -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex-grow flex flex-col hover:shadow-sm transition-shadow duration-200">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Authorization</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">By signing below, I certify that this comparison was conducted fairly and follows company procurement guidelines.</p>
+<!-- Signature Canvas Area -->
+<div class="flex-grow flex flex-col mb-md">
+<div class="flex justify-between items-end mb-xs">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Employee Signature</label>
+<button class="text-secondary font-label-sm text-label-sm hover:text-primary transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">ink_eraser</span>
+                                Clear
+                            </button>
+</div>
+<div class="border border-outline-variant rounded-lg bg-surface-bright flex-grow min-h-[200px] relative cursor-crosshair flex items-center justify-center overflow-hidden">
+<!-- Placeholder for canvas -->
+<span class="font-body-sm text-body-sm text-outline absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 pointer-events-none opacity-50">Sign here</span>
+<canvas class="absolute inset-0 w-full h-full"></canvas>
+</div>
+</div>
+<!-- Signer Info -->
+<div class="mb-lg">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-xs">Signed By</label>
+<div class="flex items-center gap-sm bg-surface-container-low p-sm rounded border border-outline-variant">
+<div class="w-8 h-8 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-md text-label-md">JD</div>
+<div>
+<div class="font-body-sm text-body-sm text-on-surface font-medium">Jane Doe</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Procurement Specialist II</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="mt-auto flex flex-col gap-sm">
+<button class="w-full bg-primary-container text-on-primary hover:bg-primary-fixed-variant transition-colors py-sm px-md rounded-lg font-label-md text-label-md flex items-center justify-center gap-xs shadow-sm">
+<span class="material-symbols-outlined text-[18px]">send</span>
+                            Submit for Review
+                        </button>
+<button class="w-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low transition-colors py-sm px-md rounded-lg font-label-md text-label-md flex items-center justify-center gap-xs">
+                            Save Draft
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface-container dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline shadow-sm fixed bottom-0 w-full z-50">
+<div class="flex justify-around items-center h-16 w-full px-sm">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">request_quote</span>
+<span class="font-label-md text-label-md mt-xs">Requests</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high rounded-lg p-1 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">compare_arrows</span>
+<span class="font-label-md text-label-md mt-xs">Compare</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high rounded-lg p-1 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-md text-label-md mt-xs">Vendors</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high rounded-lg p-1 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md mt-xs">Settings</span>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ProcureTrack - Settings</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#515f74",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "on-primary-fixed": "#00174b",
+                        "outline": "#737686",
+                        "primary": "#004ac6",
+                        "on-primary-container": "#eeefff",
+                        "secondary-fixed": "#d5e3fc",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eceef0",
+                        "surface-container-high": "#e6e8ea",
+                        "secondary-container": "#d5e3fc",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "surface-bright": "#f7f9fb",
+                        "surface-container-low": "#f2f4f6",
+                        "on-tertiary-container": "#bdffdb",
+                        "surface-tint": "#0053db",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary-fixed": "#dbe1ff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "surface-dim": "#d8dadc",
+                        "on-tertiary-fixed": "#002113",
+                        "inverse-surface": "#2d3133",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#b4c5ff",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "tertiary": "#006242",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f7f9fb",
+                        "tertiary-fixed": "#6ffbbe",
+                        "on-surface-variant": "#434655",
+                        "on-surface": "#191c1e",
+                        "on-background": "#191c1e",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#007d55",
+                        "outline-variant": "#c3c6d7",
+                        "on-secondary-container": "#57657a",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e0e3e5",
+                        "primary-container": "#2563eb",
+                        "surface": "#f7f9fb",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#b4c5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin": "24px",
+                        "gutter": "16px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "body-lg": ["Geist"],
+                        "label-sm": ["Geist"],
+                        "headline-sm": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "body-md": ["Geist"],
+                        "headline-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "headline-sm": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Geist', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim w-full top-0 sticky border-b border-outline-variant dark:border-outline flat no shadows flex justify-between items-center px-margin py-md z-40 transition-colors duration-200">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined cursor-pointer active:opacity-70 text-on-surface-variant hover:bg-surface-container-low transition-colors md:hidden" style="font-variation-settings: 'FILL' 0;">menu</span>
+<span class="text-headline-md font-headline-md text-primary dark:text-primary-fixed-dim font-extrabold tracking-tight">ProcureTrack</span>
+</div>
+<!-- Desktop Navigation Cluster -->
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low transition-colors px-sm py-xs rounded" href="#">Requests</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low transition-colors px-sm py-xs rounded" href="#">Compare</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low transition-colors px-sm py-xs rounded" href="#">Vendors</a>
+<a class="text-primary font-bold font-label-md text-label-md bg-secondary-container text-on-secondary-container px-sm py-xs rounded transition-colors" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center overflow-hidden border border-outline-variant cursor-pointer hover:opacity-80 transition-opacity">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="A professional headshot of a corporate user, neutral lighting, corporate environment, modern light-mode aesthetic. High quality, clear, focused on the face with a slight smile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIWOqlOWn4pApBPecOGfl5w7i4rjVnYkbKW4YQGQslA03cYRopD9yziqiz6uYNTLYpdRGy_LbgXXQeV5_FmpaCcyKM85k15xszOXCUY1kf80fDgh4zoI7xpcExui8DoMbjSod2EwX6TmuItnVgJNZMn23ri6IMqbHfoYBX76ibcwf7AmnN3h6_4nLpnghVoeINdglWLpu9f-tdx400OFY-ZkkhlRxwxVLrwZlIw_yxDXvAxq5Hpc7IBC7I3m5EQNtfqlrbJ83rvcOy"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-margin py-xl flex flex-col md:flex-row gap-xl pb-32 md:pb-xl">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden md:flex flex-col w-64 shrink-0 space-y-sm sticky top-24 h-fit">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-sm px-sm">Settings</h2>
+<nav class="flex flex-col gap-xs">
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg bg-surface-container text-primary font-body-sm text-body-sm font-semibold" href="#profile">
+<span class="material-symbols-outlined text-[20px]">person</span>
+                    User Profile
+                </a>
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg hover:bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm transition-colors cursor-pointer" href="#system">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+                    System Configuration
+                </a>
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg hover:bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm transition-colors cursor-pointer" href="#notifications">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+                    Notifications
+                </a>
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg hover:bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm transition-colors cursor-pointer" href="#team">
+<span class="material-symbols-outlined text-[20px]">group</span>
+                    Team Management
+                </a>
+<a class="flex items-center gap-sm px-sm py-sm rounded-lg hover:bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm transition-colors cursor-pointer" href="#security">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+                    Security
+                </a>
+</nav>
+</aside>
+<!-- Settings Content Area -->
+<div class="flex-1 flex flex-col gap-lg max-w-3xl">
+<div class="md:hidden mb-sm">
+<h1 class="font-display-lg text-display-lg text-on-surface">Settings</h1>
+</div>
+<!-- Profile Section -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant flex flex-col overflow-hidden" id="profile">
+<div class="p-lg border-b border-surface-variant flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-surface-variant flex items-center justify-center overflow-hidden shrink-0">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="A professional headshot of a corporate user, neutral lighting, corporate environment, modern light-mode aesthetic. High quality, clear, focused on the face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr0PexPS4njMlWAfsiBf1MlAqZdpynWEY7TbXKEnknOqyJGouzuhnxCE6wwDDEEj4QY-EInsoThkXjeCGeQt1qs5s8qv7QnfyBc3Gfm6DKRmBFGHlsNHUcsvE1NQvC0IQW5Hc14LPA7cehev7NvJlvNRewwnPnnaxuRE2S5iQuiMIQ4zWvCVMqnxjYrCbH659QcetGkOCrqpo5HwsqtteyK5ME3iBuUz1lOe0LQTGcByeRzMFA0LwG9Uac-AijqvGlvcEj9eMp75t_"/>
+</div>
+<div class="flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sarah Jenkins</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Procurement Director • sarah.j@acmecorp.com</p>
+</div>
+<button class="px-md py-sm bg-surface-container-lowest border border-outline-variant text-on-surface rounded-lg font-label-md text-label-md hover:bg-surface-container-low transition-colors">
+                        Edit Profile
+                    </button>
+</div>
+<div class="p-lg flex flex-col gap-sm">
+<div class="flex justify-between items-center py-sm group cursor-pointer">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">Job Title</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Director of Global Sourcing</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-on-surface transition-colors">chevron_right</span>
+</div>
+<div class="flex justify-between items-center py-sm group cursor-pointer">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">Department</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Supply Chain</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-on-surface transition-colors">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- System Configuration -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant flex flex-col overflow-hidden" id="system">
+<div class="px-lg py-md border-b border-surface-variant bg-surface-bright">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">System Configuration</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Manage regional and formatting defaults.</p>
+</div>
+<div class="p-lg flex flex-col gap-md">
+<div class="flex justify-between items-center border-b border-surface-variant pb-md">
+<div class="flex flex-col gap-xs">
+<span class="font-body-md text-body-md text-on-surface">Default Currency</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">USD ($)</span>
+</div>
+<button class="text-primary font-label-md text-label-md hover:underline">Change</button>
+</div>
+<div class="flex justify-between items-center border-b border-surface-variant pb-md">
+<div class="flex flex-col gap-xs">
+<span class="font-body-md text-body-md text-on-surface">Timezone</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">America/New_York (EST)</span>
+</div>
+<button class="text-primary font-label-md text-label-md hover:underline">Change</button>
+</div>
+<div class="flex justify-between items-center pt-xs group cursor-pointer">
+<div class="flex flex-col gap-xs">
+<span class="font-body-md text-body-md text-on-surface">Data Export Format</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">CSV Standard</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-on-surface transition-colors">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Notification Preferences -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant flex flex-col overflow-hidden" id="notifications">
+<div class="px-lg py-md border-b border-surface-variant bg-surface-bright">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Notification Preferences</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Control how and when you are alerted.</p>
+</div>
+<div class="p-lg flex flex-col gap-md">
+<div class="flex justify-between items-center">
+<div class="flex flex-col pr-md">
+<span class="font-body-md text-body-md text-on-surface">Email Alerts</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Receive summaries of RFPs and order status changes.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-outline-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex justify-between items-center pt-md border-t border-surface-variant">
+<div class="flex flex-col pr-md">
+<span class="font-body-md text-body-md text-on-surface">Push Notifications</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Instant alerts for approvals and high-priority messages.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-outline-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface-container dark:bg-surface-container-lowest fixed bottom-0 w-full z-50 border-t border-outline-variant dark:border-outline shadow-sm flex justify-around items-center h-16 px-sm pb-safe">
+<div class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high active:scale-95 transition-transform duration-150 cursor-pointer w-16 h-14 rounded-xl">
+<span class="material-symbols-outlined mb-xs text-[24px]" style="font-variation-settings: 'FILL' 0;">request_quote</span>
+<span class="font-label-md text-label-md text-[10px]">Requests</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high active:scale-95 transition-transform duration-150 cursor-pointer w-16 h-14 rounded-xl">
+<span class="material-symbols-outlined mb-xs text-[24px]" style="font-variation-settings: 'FILL' 0;">compare_arrows</span>
+<span class="font-label-md text-label-md text-[10px]">Compare</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-secondary-fixed-variant hover:bg-surface-container-high active:scale-95 transition-transform duration-150 cursor-pointer w-16 h-14 rounded-xl"><span class="material-symbols-outlined mb-xs text-[24px]" style="font-variation-settings: 'FILL' 0;">task_alt</span>
+<span class="font-label-md text-label-md text-[10px]">Approved</span></div>
+<div class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 hover:bg-surface-container-high active:scale-95 transition-transform duration-150 cursor-pointer w-16 h-14">
+<span class="material-symbols-outlined mb-xs text-[24px]" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label-md text-label-md text-[10px]">Settings</span>
+</div>
+</nav>
+</body></html>

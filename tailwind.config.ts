@@ -1,0 +1,68 @@
+import type { Config } from "tailwindcss";
+import forms from "@tailwindcss/forms";
+
+export default {
+  darkMode: ["class"],
+  content: ["./index.html", "./src/**/*.{ts,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        background: "#ffffff",
+        surface: "#ffffff",
+        "surface-bright": "#ffffff",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f2f4f6",
+        "surface-container": "#eceef0",
+        "surface-container-high": "#e6e8ea",
+        "surface-container-highest": "#e0e3e5",
+        "surface-variant": "#e0e3e5",
+        "surface-dim": "#d8dadc",
+        "on-surface": "#191c1e",
+        "on-background": "#191c1e",
+        "on-surface-variant": "#434655",
+        outline: "#737686",
+        "outline-variant": "#c3c6d7",
+        primary: "#FF6B35",
+        "primary-hover": "#E85A24",
+        "primary-container": "#FF6B35",
+        "primary-soft": "#FFF0EA",
+        "primary-border": "#FFC3AD",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#7A260D",
+        secondary: "#515f74",
+        "secondary-container": "#FFE2D6",
+        "on-secondary-container": "#57657a",
+        tertiary: "#006242",
+        "tertiary-container": "#007d55",
+        "tertiary-fixed": "#6ffbbe",
+        "on-tertiary": "#ffffff",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+        "surface-tint": "#FF6B35",
+      },
+      borderRadius: {
+        DEFAULT: "0.25rem",
+        lg: "0.5rem",
+        xl: "0.75rem",
+      },
+      boxShadow: {
+        soft: "0px 4px 12px rgba(15, 23, 42, 0.05)",
+        modal: "0px 10px 25px rgba(15, 23, 42, 0.10)",
+      },
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+      },
+      fontSize: {
+        "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "0", fontWeight: "700" }],
+        "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "0", fontWeight: "600" }],
+        "headline-sm": ["18px", { lineHeight: "28px", fontWeight: "600" }],
+        "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+        "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+        "body-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }],
+        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0", fontWeight: "600" }],
+        "label-sm": ["11px", { lineHeight: "14px", fontWeight: "500" }],
+      },
+    },
+  },
+  plugins: [forms],
+} satisfies Config;
